@@ -1,3 +1,4 @@
+```mermaid
 flowchart LR
 
     Manager[Manager]
@@ -13,9 +14,8 @@ flowchart LR
 
     Manager --> UC1
     Manager --> UC2
-
     User --> UC3
     User --> UC4
-
     External --> UC5
     External --> UC6
+```
